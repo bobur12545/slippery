@@ -1,0 +1,65 @@
+.ee
+{
+    color: yellow;
+    text-align: center;
+}
+
+.kok {
+    color: black;
+    text-align: center;
+
+}
+
+.table {
+    border: 2px solid yellow;
+    border-collapse: collapse;
+    width: 600px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+
+.ok {
+    border: 4px solid yellow;
+    font-size: 25px;
+    text-align: center;
+    color: white;
+}
+
+
+.lol {
+    text-align: center;
+}
+
+.uou {
+    color: green    ;
+}
+
+.pop {
+    background-color: rgb(10, 10, 80);
+}
+
+.ppp {
+    color: white;
+}
+
+.kkk {
+    color: white;
+}
+
+.katak {
+    background-color: white;
+   height: 20px;
+}
+
+.oil {
+    background-color: yellow;
+    color: black;
+    text-align: center;
+    width: 200px;
+    height: 20px;
+    border-radius: 10px;
+    margin: 0 auto;
+} 
+
+     
